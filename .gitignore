@@ -1,0 +1,9 @@
+*.key
+.env*
+__pycache__/
+*.jsonl
+!session.jsonl
+*.log
+.venv/
+
+!web-session.jsonl
